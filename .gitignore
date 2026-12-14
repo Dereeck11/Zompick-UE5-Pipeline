@@ -1,0 +1,30 @@
+# Unreal Engine build & cache artifacts
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.cache/
+*.sln
+*.vcxproj*
+optix7cache.db
+
+# Heavy binary assets (regenerated via Python pipeline or tracked via Git LFS)
+Content/**/*.uasset
+Content/**/*.umap
+*.fbx
+*.blend
+*.blend1
+*.wav
+*.mp3
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.cmd_queue/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

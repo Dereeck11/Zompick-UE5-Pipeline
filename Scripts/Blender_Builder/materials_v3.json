@@ -1,0 +1,254 @@
+{
+  "Mat_Steel_Worn": {
+    "color": [0.24, 0.26, 0.28, 1.0],
+    "metallic": 0.75,
+    "roughness": 0.48,
+    "emissive": [0.0, 0.0, 0.0],
+    "emissive_strength": 0.0
+  },
+  "Mat_Steel_Dark": {
+    "color": [0.12, 0.13, 0.15, 1.0],
+    "metallic": 0.80,
+    "roughness": 0.42,
+    "emissive": [0.0, 0.0, 0.0],
+    "emissive_strength": 0.0
+  },
+  "Mat_Black_Matte": {
+    "color": [0.05, 0.05, 0.06, 1.0],
+    "metallic": 0.10,
+    "roughness": 0.85,
+    "emissive": [0.0, 0.0, 0.0],
+    "emissive_strength": 0.0
+  },
+  "Mat_Wood_Dark": {
+    "color": [0.18, 0.11, 0.06, 1.0],
+    "metallic": 0.05,
+    "roughness": 0.78,
+    "emissive": [0.0, 0.0, 0.0],
+    "emissive_strength": 0.0
+  },
+  "Mat_Olive_Drab": {
+    "color": [0.14, 0.18, 0.11, 1.0],
+    "metallic": 0.08,
+    "roughness": 0.76,
+    "emissive": [0.0, 0.0, 0.0],
+    "emissive_strength": 0.0
+  },
+  "Mat_Brass_Aged": {
+    "color": [0.42, 0.33, 0.16, 1.0],
+    "metallic": 0.78,
+    "roughness": 0.46,
+    "emissive": [0.0, 0.0, 0.0],
+    "emissive_strength": 0.0
+  },
+  "Mat_Concrete_Stone": {
+    "color": [0.28, 0.29, 0.30, 1.0],
+    "metallic": 0.05,
+    "roughness": 0.88,
+    "emissive": [0.0, 0.0, 0.0],
+    "emissive_strength": 0.0
+  },
+  "Mat_Earth_Muted": {
+    "color": [0.22, 0.18, 0.14, 1.0],
+    "metallic": 0.05,
+    "roughness": 0.84,
+    "emissive": [0.0, 0.0, 0.0],
+    "emissive_strength": 0.0
+  },
+  "Mat_Leather_Brown": {
+    "color": [0.14, 0.09, 0.05, 1.0],
+    "metallic": 0.08,
+    "roughness": 0.72,
+    "emissive": [0.0, 0.0, 0.0],
+    "emissive_strength": 0.0
+  },
+  "Mat_Charcoal_Cloth": {
+    "color": [0.10, 0.11, 0.12, 1.0],
+    "metallic": 0.05,
+    "roughness": 0.82,
+    "emissive": [0.0, 0.0, 0.0],
+    "emissive_strength": 0.0
+  },
+  "Mat_Zombie_Skin": {
+    "color": [0.28, 0.33, 0.26, 1.0],
+    "metallic": 0.05,
+    "roughness": 0.75,
+    "emissive": [0.0, 0.0, 0.0],
+    "emissive_strength": 0.0
+  },
+  "Mat_Zombie_Rags": {
+    "color": [0.19, 0.17, 0.15, 1.0],
+    "metallic": 0.04,
+    "roughness": 0.88,
+    "emissive": [0.0, 0.0, 0.0],
+    "emissive_strength": 0.0
+  },
+  "Mat_Beast_FurDark": {
+    "color": [0.11, 0.09, 0.09, 1.0],
+    "metallic": 0.06,
+    "roughness": 0.78,
+    "emissive": [0.0, 0.0, 0.0],
+    "emissive_strength": 0.0
+  },
+  "Mat_Beast_Flesh": {
+    "color": [0.38, 0.06, 0.06, 1.0],
+    "metallic": 0.08,
+    "roughness": 0.32,
+    "emissive": [0.10, 0.01, 0.01],
+    "emissive_strength": 0.25
+  },
+  "Mat_Bone_Fangs": {
+    "color": [0.76, 0.70, 0.54, 1.0],
+    "metallic": 0.04,
+    "roughness": 0.56,
+    "emissive": [0.0, 0.0, 0.0],
+    "emissive_strength": 0.0
+  },
+  "Mat_Boss_RustRed": {
+    "color": [0.28, 0.09, 0.07, 1.0],
+    "metallic": 0.45,
+    "roughness": 0.62,
+    "emissive": [0.0, 0.0, 0.0],
+    "emissive_strength": 0.0
+  },
+  "Mat_Scope_Lens": {
+    "color": [0.12, 0.55, 0.72, 1.0],
+    "metallic": 0.35,
+    "roughness": 0.12,
+    "emissive": [0.08, 0.45, 0.65],
+    "emissive_strength": 1.1
+  },
+  "Mat_Zombie_Eye": {
+    "color": [0.75, 0.82, 0.32, 1.0],
+    "metallic": 0.05,
+    "roughness": 0.35,
+    "emissive": [0.65, 0.72, 0.20],
+    "emissive_strength": 1.4
+  },
+  "Mat_BioTank_Glow": {
+    "color": [0.14, 0.68, 0.52, 1.0],
+    "metallic": 0.10,
+    "roughness": 0.18,
+    "emissive": [0.10, 0.68, 0.50],
+    "emissive_strength": 1.65
+  },
+  "Mat_Generator_Glow": {
+    "color": [0.85, 0.34, 0.08, 1.0],
+    "metallic": 0.25,
+    "roughness": 0.30,
+    "emissive": [0.90, 0.32, 0.06],
+    "emissive_strength": 1.85
+  },
+  "Mat_FX_FireCore": {
+    "color": [1.00, 0.72, 0.18, 1.0],
+    "metallic": 0.0,
+    "roughness": 0.35,
+    "emissive": [1.00, 0.56, 0.12],
+    "emissive_strength": 5.5
+  },
+  "Mat_FX_FireOuter": {
+    "color": [0.95, 0.26, 0.05, 1.0],
+    "metallic": 0.0,
+    "roughness": 0.55,
+    "emissive": [0.95, 0.22, 0.04],
+    "emissive_strength": 3.4
+  },
+  "Mat_FX_Shockwave": {
+    "color": [1.00, 0.62, 0.16, 1.0],
+    "metallic": 0.0,
+    "roughness": 0.25,
+    "emissive": [1.00, 0.48, 0.12],
+    "emissive_strength": 4.2
+  },
+  "Mat_FX_WarningRed": {
+    "color": [1.00, 0.14, 0.10, 1.0],
+    "metallic": 0.10,
+    "roughness": 0.28,
+    "emissive": [1.00, 0.12, 0.08],
+    "emissive_strength": 4.0
+  },
+  "Mat_FX_LaserBeam": {
+    "color": [1.00, 0.20, 0.14, 1.0],
+    "metallic": 0.0,
+    "roughness": 0.20,
+    "emissive": [1.00, 0.18, 0.10],
+    "emissive_strength": 6.0
+  },
+  "Mat_Sign_EmblemGold": {
+    "color": [0.95, 0.74, 0.22, 1.0],
+    "metallic": 0.35,
+    "roughness": 0.30,
+    "emissive": [0.92, 0.68, 0.18],
+    "emissive_strength": 2.2
+  },
+  "Mat_Boss_Iron": {
+    "color": [0.13, 0.12, 0.15, 1.0],
+    "metallic": 0.86,
+    "roughness": 0.42,
+    "emissive": [0.0, 0.0, 0.0],
+    "emissive_strength": 0.0
+  },
+  "Mat_Boss_Core": {
+    "color": [1.0, 0.18, 0.08, 1.0],
+    "metallic": 0.08,
+    "roughness": 0.20,
+    "emissive": [1.0, 0.18, 0.08],
+    "emissive_strength": 3.2
+  },
+  "Mat_Boss_Visor": {
+    "color": [1.0, 0.30, 0.10, 1.0],
+    "metallic": 0.10,
+    "roughness": 0.18,
+    "emissive": [1.0, 0.28, 0.10],
+    "emissive_strength": 3.5
+  },
+  "Mat_Hero_Boss": {
+    "color": [1.0, 1.0, 1.0, 1.0],
+    "metallic": 1.0,
+    "roughness": 1.0,
+    "emissive": [0.0, 0.0, 0.0],
+    "emissive_strength": 0.0
+  },
+  "Mat_Hero_BossOrb": {
+    "color": [1.0, 1.0, 1.0, 1.0],
+    "metallic": 1.0,
+    "roughness": 1.0,
+    "emissive": [0.18, 0.04, 0.01],
+    "emissive_strength": 1.0
+  },
+  "Mat_Hero_BossBomb": {
+    "color": [1.0, 1.0, 1.0, 1.0],
+    "metallic": 1.0,
+    "roughness": 1.0,
+    "emissive": [0.08, 0.02, 0.01],
+    "emissive_strength": 1.0
+  },
+  "Mat_Hero_Zombie": {
+    "color": [1.0, 1.0, 1.0, 1.0],
+    "metallic": 1.0,
+    "roughness": 1.0,
+    "emissive": [0.0, 0.0, 0.0],
+    "emissive_strength": 0.0
+  },
+  "Mat_Hero_ZombieFat": {
+    "color": [1.0, 1.0, 1.0, 1.0],
+    "metallic": 1.0,
+    "roughness": 1.0,
+    "emissive": [0.0, 0.0, 0.0],
+    "emissive_strength": 0.0
+  },
+  "Mat_Hero_ZombieDwarf": {
+    "color": [1.0, 1.0, 1.0, 1.0],
+    "metallic": 1.0,
+    "roughness": 1.0,
+    "emissive": [0.0, 0.0, 0.0],
+    "emissive_strength": 0.0
+  },
+  "Mat_Hero_Beast": {
+    "color": [1.0, 1.0, 1.0, 1.0],
+    "metallic": 1.0,
+    "roughness": 1.0,
+    "emissive": [0.0, 0.0, 0.0],
+    "emissive_strength": 0.0
+  }
+}

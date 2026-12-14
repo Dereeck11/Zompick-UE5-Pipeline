@@ -1,0 +1,266 @@
+{
+  "characters": {
+    "mechanic": {
+      "asset_name": "SK_Mixamo_Warzombie",
+      "asset_path": "/Game/Mixamo/Characters/Mechanic/SK_Mixamo_Warzombie",
+      "object_path": "/Game/Mixamo/Characters/Mechanic/SK_Mixamo_Warzombie.SK_Mixamo_Warzombie",
+      "raw_height": 208.08,
+      "min_z": -1.19,
+      "target_height": 182.0,
+      "scale": 0.8747,
+      "num_mats": 1
+    },
+    "hazmat": {
+      "asset_name": "SK_Mixamo_Copzombie",
+      "asset_path": "/Game/Mixamo/Characters/Hazmat/SK_Mixamo_Copzombie",
+      "object_path": "/Game/Mixamo/Characters/Hazmat/SK_Mixamo_Copzombie.SK_Mixamo_Copzombie",
+      "raw_height": 204.21,
+      "min_z": -0.67,
+      "target_height": 182.0,
+      "scale": 0.8913,
+      "num_mats": 4
+    },
+    "zombiegirl": {
+      "asset_name": "SK_Mixamo_Zombiegirl",
+      "asset_path": "/Game/Mixamo/Characters/Zombiegirl/SK_Mixamo_Zombiegirl",
+      "object_path": "/Game/Mixamo/Characters/Zombiegirl/SK_Mixamo_Zombiegirl.SK_Mixamo_Zombiegirl",
+      "raw_height": 206.58,
+      "min_z": -2.77,
+      "target_height": 172.0,
+      "scale": 0.8326,
+      "num_mats": 3
+    },
+    "guard": {
+      "asset_name": "SK_Mixamo_Parasite",
+      "asset_path": "/Game/Mixamo/Characters/Guard/SK_Mixamo_Parasite",
+      "object_path": "/Game/Mixamo/Characters/Guard/SK_Mixamo_Parasite.SK_Mixamo_Parasite",
+      "raw_height": 202.84,
+      "min_z": -1.66,
+      "target_height": 188.0,
+      "scale": 0.9269,
+      "num_mats": 2
+    },
+    "fat": {
+      "asset_name": "SK_Mixamo_Pumpkinhulk",
+      "asset_path": "/Game/Mixamo/Characters/Fat/SK_Mixamo_Pumpkinhulk",
+      "object_path": "/Game/Mixamo/Characters/Fat/SK_Mixamo_Pumpkinhulk.SK_Mixamo_Pumpkinhulk",
+      "raw_height": 203.94,
+      "min_z": 0.12,
+      "target_height": 208.0,
+      "scale": 1.0199,
+      "num_mats": 1
+    },
+    "dwarf": {
+      "asset_name": "SK_Mixamo_Goblin",
+      "asset_path": "/Game/Mixamo/Characters/Dwarf_Goblin/SK_Mixamo_Goblin",
+      "object_path": "/Game/Mixamo/Characters/Dwarf_Goblin/SK_Mixamo_Goblin.SK_Mixamo_Goblin",
+      "raw_height": 209.91,
+      "min_z": -1.89,
+      "target_height": 152.0,
+      "scale": 0.7241,
+      "num_mats": 2
+    },
+    "boss": {
+      "asset_name": "SK_Mixamo_Skeletonzombie",
+      "asset_path": "/Game/Mixamo/Characters/Boss/SK_Mixamo_Skeletonzombie",
+      "object_path": "/Game/Mixamo/Characters/Boss/SK_Mixamo_Skeletonzombie.SK_Mixamo_Skeletonzombie",
+      "raw_height": 206.16,
+      "min_z": -1.62,
+      "target_height": 310.0,
+      "scale": 1.5037,
+      "num_mats": 2
+    },
+    "beast": {
+      "asset_name": "SK_HellHound_Realistic",
+      "asset_path": "/Game/Hellhound_Realistic/SK_HellHound_Realistic",
+      "object_path": "/Game/Hellhound_Realistic/SK_HellHound_Realistic.SK_HellHound_Realistic",
+      "raw_height": 97.21,
+      "raw_dims_cm": [
+        117.3,
+        36.0,
+        97.2
+      ],
+      "min_z": -0.04,
+      "target_height": 96.0,
+      "scale": 0.9876,
+      "yaw_offset": 180.0
+    },
+    "beast_magma": {
+      "asset_name": "SK_MagmaHound_Realistic",
+      "asset_path": "/Game/MagmaHound_Realistic/SK_MagmaHound_Realistic",
+      "object_path": "/Game/MagmaHound_Realistic/SK_MagmaHound_Realistic.SK_MagmaHound_Realistic",
+      "raw_height": 1.04,
+      "raw_dims_cm": [
+        0.6,
+        1.6,
+        1.0
+      ],
+      "min_z": -0.0,
+      "target_height": 92.0,
+      "scale": 88.7023,
+      "yaw_offset": -90.0
+    },
+    "fat_mutant": {
+      "asset_name": "SK_Mixamo_Mutant",
+      "asset_path": "/Game/Mixamo/Characters/Fat_Mutant/SK_Mixamo_Mutant",
+      "object_path": "/Game/Mixamo/Characters/Fat_Mutant/SK_Mixamo_Mutant.SK_Mixamo_Mutant",
+      "raw_height": 186.03,
+      "min_z": -0.59,
+      "target_height": 216.0,
+      "scale": 1.1611,
+      "num_mats": 1
+    }
+  },
+  "animations": {
+    "walk": {
+      "asset_name": "Anim_Mixamo_Walk",
+      "asset_path": "/Game/Mixamo/Animations/Anim_Mixamo_Walk",
+      "object_path": "/Game/Mixamo/Animations/Anim_Mixamo_Walk.Anim_Mixamo_Walk",
+      "duration": 4.033
+    },
+    "run": {
+      "asset_name": "Anim_Mixamo_Run",
+      "asset_path": "/Game/Mixamo/Animations/Anim_Mixamo_Run",
+      "object_path": "/Game/Mixamo/Animations/Anim_Mixamo_Run.Anim_Mixamo_Run",
+      "duration": 0.8
+    },
+    "attack": {
+      "asset_name": "Anim_Mixamo_Attack",
+      "asset_path": "/Game/Mixamo/Animations/Anim_Mixamo_Attack",
+      "object_path": "/Game/Mixamo/Animations/Anim_Mixamo_Attack.Anim_Mixamo_Attack",
+      "duration": 2.633
+    },
+    "hit": {
+      "asset_name": "Anim_Mixamo_Hit",
+      "asset_path": "/Game/Mixamo/Animations/Anim_Mixamo_Hit",
+      "object_path": "/Game/Mixamo/Animations/Anim_Mixamo_Hit.Anim_Mixamo_Hit",
+      "duration": 2.0
+    },
+    "dying": {
+      "asset_name": "Anim_Mixamo_Dying",
+      "asset_path": "/Game/Mixamo/Animations/Anim_Mixamo_Dying",
+      "object_path": "/Game/Mixamo/Animations/Anim_Mixamo_Dying.Anim_Mixamo_Dying",
+      "duration": 3.333
+    },
+    "scream": {
+      "asset_name": "Anim_Mixamo_Scream",
+      "asset_path": "/Game/Mixamo/Animations/Anim_Mixamo_Scream",
+      "object_path": "/Game/Mixamo/Animations/Anim_Mixamo_Scream.Anim_Mixamo_Scream",
+      "duration": 2.8
+    },
+    "hh_gallop": {
+      "asset_name": "SK_HellHound_Realistic_Anim_Walk",
+      "asset_path": "/Game/Hellhound_Realistic/SK_HellHound_Realistic_Anim_Walk",
+      "object_path": "/Game/Hellhound_Realistic/SK_HellHound_Realistic_Anim_Walk.SK_HellHound_Realistic_Anim_Walk",
+      "duration": 1.375
+    },
+    "hh_bite": {
+      "asset_name": "SK_HellHound_Realistic_Anim_AttackStance",
+      "asset_path": "/Game/Hellhound_Realistic/SK_HellHound_Realistic_Anim_AttackStance",
+      "object_path": "/Game/Hellhound_Realistic/SK_HellHound_Realistic_Anim_AttackStance.SK_HellHound_Realistic_Anim_AttackStance",
+      "duration": 1.042
+    },
+    "hh_leap": {
+      "asset_name": "SK_HellHound_Realistic_Anim_Roar",
+      "asset_path": "/Game/Hellhound_Realistic/SK_HellHound_Realistic_Anim_Roar",
+      "object_path": "/Game/Hellhound_Realistic/SK_HellHound_Realistic_Anim_Roar.SK_HellHound_Realistic_Anim_Roar",
+      "duration": 2.5
+    },
+    "hh_hit": {
+      "asset_name": "SK_HellHound_Realistic_Anim_IddleHeadShake",
+      "asset_path": "/Game/Hellhound_Realistic/SK_HellHound_Realistic_Anim_IddleHeadShake",
+      "object_path": "/Game/Hellhound_Realistic/SK_HellHound_Realistic_Anim_IddleHeadShake.SK_HellHound_Realistic_Anim_IddleHeadShake",
+      "duration": 3.75
+    },
+    "hh_death": {
+      "asset_name": "SK_HellHound_Realistic_Anim_Roar",
+      "asset_path": "/Game/Hellhound_Realistic/SK_HellHound_Realistic_Anim_Roar",
+      "object_path": "/Game/Hellhound_Realistic/SK_HellHound_Realistic_Anim_Roar.SK_HellHound_Realistic_Anim_Roar",
+      "duration": 2.5
+    },
+    "idle": {
+      "asset_name": "Anim_Mixamo_Idle",
+      "asset_path": "/Game/Mixamo/Animations/Anim_Mixamo_Idle",
+      "object_path": "/Game/Mixamo/Animations/Anim_Mixamo_Idle.Anim_Mixamo_Idle",
+      "duration": 6.1
+    },
+    "punch": {
+      "asset_name": "Anim_Mixamo_Punch",
+      "asset_path": "/Game/Mixamo/Animations/Anim_Mixamo_Punch",
+      "object_path": "/Game/Mixamo/Animations/Anim_Mixamo_Punch.Anim_Mixamo_Punch",
+      "duration": 3.833
+    },
+    "boss_swipe": {
+      "asset_name": "Anim_Mixamo_MutantSwipe",
+      "asset_path": "/Game/Mixamo/Animations/Anim_Mixamo_MutantSwipe",
+      "object_path": "/Game/Mixamo/Animations/Anim_Mixamo_MutantSwipe.Anim_Mixamo_MutantSwipe",
+      "duration": 2.667
+    },
+    "agonize": {
+      "asset_name": "Anim_Mixamo_Agonize",
+      "asset_path": "/Game/Mixamo/Animations/Anim_Mixamo_Agonize",
+      "object_path": "/Game/Mixamo/Animations/Anim_Mixamo_Agonize.Anim_Mixamo_Agonize",
+      "duration": 11.633
+    },
+    "walk_mutant": {
+      "asset_name": "Anim_Mixamo_MutantWalk",
+      "asset_path": "/Game/Mixamo/Animations/Anim_Mixamo_MutantWalk",
+      "object_path": "/Game/Mixamo/Animations/Anim_Mixamo_MutantWalk.Anim_Mixamo_MutantWalk",
+      "duration": 1.433
+    },
+    "walk_crawl": {
+      "asset_name": "Anim_Mixamo_Crawl",
+      "asset_path": "/Game/Mixamo/Animations/Anim_Mixamo_Crawl",
+      "object_path": "/Game/Mixamo/Animations/Anim_Mixamo_Crawl.Anim_Mixamo_Crawl",
+      "duration": 5.133
+    },
+    "run_zombie": {
+      "asset_name": "Anim_Mixamo_ZombieRunning",
+      "asset_path": "/Game/Mixamo/Animations/Anim_Mixamo_ZombieRunning",
+      "object_path": "/Game/Mixamo/Animations/Anim_Mixamo_ZombieRunning.Anim_Mixamo_ZombieRunning",
+      "duration": 0.8
+    },
+    "death_fallback": {
+      "asset_name": "Anim_Mixamo_FallBackDeath",
+      "asset_path": "/Game/Mixamo/Animations/Anim_Mixamo_FallBackDeath",
+      "object_path": "/Game/Mixamo/Animations/Anim_Mixamo_FallBackDeath.Anim_Mixamo_FallBackDeath",
+      "duration": 2.6
+    },
+    "death_zombie": {
+      "asset_name": "Anim_Mixamo_ZombieDeath",
+      "asset_path": "/Game/Mixamo/Animations/Anim_Mixamo_ZombieDeath",
+      "object_path": "/Game/Mixamo/Animations/Anim_Mixamo_ZombieDeath.Anim_Mixamo_ZombieDeath",
+      "duration": 2.967
+    },
+    "death_flyback": {
+      "asset_name": "Anim_Mixamo_FlyBackDeath",
+      "asset_path": "/Game/Mixamo/Animations/Anim_Mixamo_FlyBackDeath",
+      "object_path": "/Game/Mixamo/Animations/Anim_Mixamo_FlyBackDeath.Anim_Mixamo_FlyBackDeath",
+      "duration": 3.033
+    },
+    "magma_run": {
+      "asset_name": "SK_MagmaHound_Realistic_Anim_Walk",
+      "asset_path": "/Game/MagmaHound_Realistic/SK_MagmaHound_Realistic_Anim_Walk",
+      "object_path": "/Game/MagmaHound_Realistic/SK_MagmaHound_Realistic_Anim_Walk.SK_MagmaHound_Realistic_Anim_Walk",
+      "duration": 1.333
+    },
+    "magma_idle": {
+      "asset_name": "SK_MagmaHound_Realistic_Anim_rig_Idle",
+      "asset_path": "/Game/MagmaHound_Realistic/SK_MagmaHound_Realistic_Anim_rig_Idle",
+      "object_path": "/Game/MagmaHound_Realistic/SK_MagmaHound_Realistic_Anim_rig_Idle.SK_MagmaHound_Realistic_Anim_rig_Idle",
+      "duration": 2.5
+    },
+    "boss_roar": {
+      "asset_name": "Anim_Mixamo_MutantRoar",
+      "asset_path": "/Game/Mixamo/Animations/Anim_Mixamo_MutantRoar",
+      "object_path": "/Game/Mixamo/Animations/Anim_Mixamo_MutantRoar.Anim_Mixamo_MutantRoar",
+      "duration": 5.4
+    },
+    "boss_jump_atk": {
+      "asset_name": "Anim_Mixamo_MutantJumpAtk",
+      "asset_path": "/Game/Mixamo/Animations/Anim_Mixamo_MutantJumpAtk",
+      "object_path": "/Game/Mixamo/Animations/Anim_Mixamo_MutantJumpAtk.Anim_Mixamo_MutantJumpAtk",
+      "duration": 3.7
+    }
+  }
+}

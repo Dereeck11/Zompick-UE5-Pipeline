@@ -1,0 +1,7 @@
+ZOMPICK - FREE OPEN-LICENSE AUDIO CREDITS (CC0 / CC-BY 3.0)
+==============================================================
+- OpenGameArt 'Zombies Sound Pack' by artisticdude (CC0 1.0 Public Domain)
+- OpenGameArt '100 CC0 SFX' by OwlishMedia (CC0 1.0 Public Domain)
+- OpenGameArt 'Q009's Weapon Sounds' by Q009 (CC-BY 3.0)
+- OpenGameArt 'Gun Reload Sounds' (CC0 / CC-BY)
+Total curated real 44.1kHz WAV SFX installed: 57/58

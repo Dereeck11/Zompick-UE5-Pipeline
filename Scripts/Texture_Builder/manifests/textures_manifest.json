@@ -1,0 +1,102 @@
+{
+  "T_Floor_Concrete_D.png": {
+    "kind": "tiling_albedo",
+    "world_size_cm": 400,
+    "srgb": true
+  },
+  "T_Floor_Concrete_N.png": {
+    "kind": "tiling_normal",
+    "world_size_cm": 400,
+    "srgb": false
+  },
+  "T_Floor_Metal_D.png": {
+    "kind": "tiling_albedo",
+    "world_size_cm": 400,
+    "srgb": true
+  },
+  "T_Floor_Metal_N.png": {
+    "kind": "tiling_normal",
+    "world_size_cm": 400,
+    "srgb": false
+  },
+  "T_Wall_Concrete_D.png": {
+    "kind": "tiling_albedo",
+    "world_size_cm": 400,
+    "srgb": true
+  },
+  "T_Wall_Concrete_N.png": {
+    "kind": "tiling_normal",
+    "world_size_cm": 400,
+    "srgb": false
+  },
+  "T_Ceiling_Panel_D.png": {
+    "kind": "tiling_albedo",
+    "world_size_cm": 400,
+    "srgb": true
+  },
+  "T_Ceiling_Panel_N.png": {
+    "kind": "tiling_normal",
+    "world_size_cm": 400,
+    "srgb": false
+  },
+  "T_Hazard_Stripe_D.png": {
+    "kind": "tiling_albedo",
+    "world_size_cm": 200,
+    "srgb": true
+  },
+  "T_Hazard_Stripe_N.png": {
+    "kind": "tiling_normal",
+    "world_size_cm": 200,
+    "srgb": false
+  },
+  "T_Door_Steel_D.png": {
+    "kind": "tiling_albedo",
+    "world_size_cm": 400,
+    "srgb": true
+  },
+  "T_Door_Steel_N.png": {
+    "kind": "tiling_normal",
+    "world_size_cm": 400,
+    "srgb": false
+  },
+  "T_UI_DamageVignette.png": {
+    "kind": "ui",
+    "srgb": true
+  },
+  "T_UI_DamageEdge.png": {
+    "kind": "ui",
+    "srgb": true
+  },
+  "T_UI_HitCross.png": {
+    "kind": "ui",
+    "srgb": true
+  },
+  "T_UI_HeadshotIcon.png": {
+    "kind": "ui",
+    "srgb": true
+  },
+  "T_Weapon_Knife.png": {
+    "kind": "ui",
+    "srgb": true
+  },
+  "T_Weapon_SmallPistol.png": {
+    "kind": "ui",
+    "srgb": true
+  },
+  "T_Weapon_HeavyPistol.png": {
+    "kind": "ui",
+    "srgb": true
+  },
+  "T_Weapon_SMG.png": {
+    "kind": "ui",
+    "srgb": true
+  },
+  "T_Weapon_Shotgun.png": {
+    "kind": "ui",
+    "srgb": true
+  },
+  "T_Weapon_AssaultRifle.png": {
+    "kind": "ui",
+    "srgb": true
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "T_House_WoodFloor_D.png": "tiling_albedo",
+  "T_House_WoodFloor_N.png": "tiling_normal",
+  "T_House_WallPlaster_D.png": "tiling_albedo",
+  "T_House_WallPlaster_N.png": "tiling_normal",
+  "T_House_WoodRoof_D.png": "tiling_albedo",
+  "T_House_WoodRoof_N.png": "tiling_normal",
+  "T_Lab_CleanFloor_D.png": "tiling_albedo",
+  "T_Lab_CleanFloor_N.png": "tiling_normal",
+  "T_Lab_PanelWall_D.png": "tiling_albedo",
+  "T_Lab_PanelWall_N.png": "tiling_normal"
+}
