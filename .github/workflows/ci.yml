@@ -1,0 +1,56 @@
+name: Zompick Pipeline CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  validate-pipeline:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate Python syntax, JSON manifests and showcase links
+        run: |
+          python - << 'EOF'
+          import json, os, py_compile, re, sys
+          errors = []
+          py_count = json_count = 0
+          for dirpath, _, files in os.walk("."):
+              if ".git" in dirpath:
+                  continue
+              for fn in files:
+                  fp = os.path.join(dirpath, fn)
+                  if fn.endswith(".py"):
+                      py_count += 1
+                      try:
+                          py_compile.compile(fp, doraise=True)
+                      except Exception as exc:
+                          errors.append(f"Syntax error in {fp}: {exc}")
+                  elif fn.endswith(".json") or fn.endswith(".uproject"):
+                      json_count += 1
+                      try:
+                          with open(fp, encoding="utf-8") as fh:
+                              json.load(fh)
+                      except Exception as exc:
+                          errors.append(f"JSON error in {fp}: {exc}")
+          with open("README.md", encoding="utf-8") as fh:
+              readme = fh.read()
+          for m in re.finditer(r"!?\[[^\]]*\]\(([^)]+)\)", readme):
+              link = m.group(1)
+              if not link.startswith(("http", "#")) and not os.path.exists(link):
+                  errors.append(f"Broken README link: {link}")
+          print(f"Validated {py_count} Python scripts and {json_count} JSON/uproject files.")
+          if errors:
+              for e in errors:
+                  print("ERROR:", e)
+              sys.exit(1)
+          EOF
